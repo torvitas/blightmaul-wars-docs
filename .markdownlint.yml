@@ -1,0 +1,8 @@
+---
+# What markdownlint checks here. The relaxed style sets no line length and
+# allows the HTML the pages use for pictures of a set width.
+extends: markdownlint/style/relaxed
+
+# The same heading may come again under another parent.
+no-duplicate-heading:
+  siblings_only: true

@@ -1,0 +1,13 @@
+# Checks before every commit. Once per clone: pre-commit install
+# By hand: pre-commit run --all-files
+# Needs markdownlint-cli2 on the PATH (npm install --global markdownlint-cli2).
+default_install_hook_types: [pre-commit]
+default_stages: [pre-commit]
+repos:
+  - repo: local
+    hooks:
+      - id: markdown
+        name: the Markdown files are written as markdownlint wants them (.markdownlint.yml)
+        entry: markdownlint-cli2
+        language: system
+        files: \.md$
