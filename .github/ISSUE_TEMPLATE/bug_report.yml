@@ -1,0 +1,117 @@
+name: Bug report
+description: Something in the game does not work as it should.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a bug. One bug per issue, please.
+        Have a quick look whether somebody has reported it already.
+
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      description: |
+        You find it in two places in the game:
+        - on the game setup screen, where you choose your team, under the name of the game;
+        - in the bottom-right corner of the scoreboard during a match.
+        If it shows two versions ("game v… · HUD v…"), copy both.
+      placeholder: v0.12.0
+    validations:
+      required: true
+
+  - type: dropdown
+    id: builder
+    attributes:
+      label: Your builder
+      options:
+        - Pyrrha Cael (Forge of Fire)
+        - Keraun Voss (Power Plant)
+        - Yrsa Rime (Ice Freezer)
+        - Cassian Hemlock (Poison Pool)
+        - Petrus Gravane (Stone Sanctuary)
+        - Caelus Aquilon (Air Fortress)
+        - Kessel Faber (Tech Center)
+        - Morna Vesper (Nightmare Crypt)
+        - Sekha Mau (Cattery)
+        - None yet, or it does not matter
+    validations:
+      required: true
+
+  - type: input
+    id: wave
+    attributes:
+      label: Wave
+      description: The number of the wave when it happened. Write "before wave 1" if it was before the first wave.
+      placeholder: "12"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: team
+    attributes:
+      label: Players in your team
+      options:
+        - 1 (only me)
+        - "2"
+        - "3"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: opponents
+    attributes:
+      label: The other team
+      options:
+        - Nobody (I played alone)
+        - The Duke's bots
+        - 1 player
+        - 2 players
+        - 3 players
+    validations:
+      required: true
+
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: Tell us what you saw. What did you do just before?
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: What should have happened instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      description: If you know, the steps that lead to the bug.
+      placeholder: |
+        1. Pick ...
+        2. Build ...
+        3. ...
+    validations:
+      required: false
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshot or console log
+      description: |
+        Drag a screenshot or a video into this box.
+
+        A console log helps a lot with errors. To get one:
+        1. In Steam, right-click Dota 2, choose Properties, and add `-condebug` to the launch options.
+        2. Play until the bug happens, then quit Dota 2.
+        3. Attach the file `console.log` from the folder `dota 2 beta/game/dota` of your Steam library.
+        The game's own lines in it start with `[BMW]`.
+    validations:
+      required: false

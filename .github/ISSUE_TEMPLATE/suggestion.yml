@@ -1,0 +1,50 @@
+name: Suggestion
+description: An idea for the game, or for this guide.
+title: "[Suggestion]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for your idea. One idea per issue, please.
+
+  - type: dropdown
+    id: about
+    attributes:
+      label: What is it about?
+      options:
+        - The game
+        - A builder or a tower
+        - Creeps and waves
+        - The fortress
+        - Gold, wood and sends
+        - The screen and the buttons
+        - This guide
+        - Something else
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What should be new, or different?
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What would it make better? What bothers you now?
+    validations:
+      required: false
+
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      description: If you know it. It stands under the name of the game on the game setup screen, and in the bottom-right corner of the scoreboard.
+      placeholder: v0.12.0
+    validations:
+      required: false
