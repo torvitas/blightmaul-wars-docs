@@ -104,10 +104,10 @@ The button **Call next wave**, left of the status bar, asks for the next wave at
 The button **Call a boss** sends one boss at your own fortress. It walks along the side column nearest to your yard.
 
 * From wave 5 on.
-* The boss is as tough as about ten creeps of the running wave and hits the fortress like eight of them. It has the next boss rule.
+* The boss is as tough as about ten creeps of the running wave and hits the fortress like eight of them. In a boss wave, it is as tough as eight of its bosses and hits like four. It has the next boss rule.
 * It pays no bounty itself. But if a tower of your team kills it, you choose one of three **rewards**: gold, wood, or experience for your builder.
 * The reward grows with the wave. The button shows it.
-* One boss at a time. The next one can come three waves after you chose your reward.
+* One boss at a time. You can call the next one three waves after the last, once it is gone and you have chosen your reward.
 * Not while your fortress has less than a quarter of its health.
 
 ## Tougher creeps
