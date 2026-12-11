@@ -99,6 +99,20 @@ Everyone sees who has won and is asked **Play again?** for 30 seconds.
 If more than half of the players say yes, the match starts again with the same players and teams.
 Otherwise the match ends.
 
+### One more wave
+
+The winners have a third button: **One more wave**.
+If more than half of the winning team's players choose it, the match goes on for them.
+If you won alone against the Duke, one click is enough. Bots never vote.
+
+* The waves keep coming on the winners' half, and their numbers count on. The fallen half stays quiet.
+* Nobody can send creeps any more: there is nobody to send them to.
+* Income, the next-wave vote and bosses are the winners' alone. The other team may stay and watch.
+* The win stays yours, however it ends.
+
+It ends when your own keep falls, or when you press the small **End the match** button under the challenge.
+Then everyone is asked **Play again?** once more, with the wave you held until.
+
 ## Playing against the Duke
 
 The game has computer players: **the Duke** and his three bots.
@@ -107,6 +121,8 @@ The game has computer players: **the Duke** and his three bots.
 * The Duke's three bots take the other team. All players, at most three, play together on the host's team.
 * The bots pick their builders at random. They build mazes, raise their towers, send creeps, strengthen their fortress and rebuild a fallen gate.
 * They play by the same rules as you and get no extra gold.
+* Each bot is named after its builder, like **Pyrrha (Bot)**.
+* They tease you in all chat when something happens: a leak, a boss, a falling fortress, the end of the match. The host can switch **Bot chat** off in the setup, under Play vs the Duke.
 
 **Playing alone without the Duke.** The fortress of a team nobody plays on cannot be hurt.
 So you can start a match alone and learn the game at your own pace.

@@ -4,7 +4,7 @@
 
 At the start of a match every player picks one of these 9 builders. A builder builds nine towers of its own, five on the first page of its build buttons and four on the second. Every builder also has the wall, the house and four plates.
 
-All numbers on these pages are those of game version 1.1.0.
+All numbers on these pages are those of game version 1.2.0.
 
 | | Builder | Signature |
 | --- | --- | --- |
