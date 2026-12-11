@@ -94,10 +94,19 @@ See [Building](building.md#levels-and-talents-of-a-tower).
 
 ## The end of a match
 
-When a keep falls, the match is decided.
-Everyone sees who has won and is asked **Play again?** for 30 seconds.
-If more than half of the players say yes, the match starts again with the same players and teams.
-Otherwise the match ends.
+When a keep falls, the match is decided, and the **results** open:
+
+* who has won, in which wave, and how long the match took;
+* a row for every player, bots too: builder and level, creeps killed, damage done by their towers, gold and wood earned, towers and what they are worth, creeps sent and how many got through, bosses called and won;
+* for each team how many creeps got through and how many waves it killed without a leak;
+* highlights: the tower that did the most damage, the biggest single hit, the tower with the most kills, the longest run of waves without a leak, the worst wave, who sent the most, and each keep's health through the waves.
+
+Below them everyone chooses: **Play again** or **End the match**.
+If more than half of the players choose Play again, the match starts again with the same players and teams.
+Otherwise the match ends, and the results stay on the screen.
+There is no hurry: the question waits until a choice has its majority.
+Only after five minutes does the match end by itself; the last 30 seconds are counted down.
+**Look at the map** puts the results aside, the **Results** button brings them back.
 
 ### One more wave
 
@@ -111,7 +120,7 @@ If you won alone against the Duke, one click is enough. Bots never vote.
 * The win stays yours, however it ends.
 
 It ends when your own keep falls, or when you press the small **End the match** button under the challenge.
-Then everyone is asked **Play again?** once more, with the wave you held until.
+Then the results open again, for the whole match, with the wave you held until, and everyone chooses once more.
 
 ## Playing against the Duke
 
