@@ -12,7 +12,7 @@ The team whose keep falls first loses.
 **Play it:** [Blightmaul Wars on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849716948).
 Subscribe there, and Dota 2 lists it among its custom games.
 
-This guide describes **version 1.0.0** of the game.
+This guide describes **version 1.1.0** of the game.
 
 ## The guide
 
@@ -38,7 +38,7 @@ Please give the game's version with a bug report. You find it in two places in t
 * on the **game setup** screen, where you choose your team, under the name of the game;
 * in the **bottom-right corner of the scoreboard** during a match.
 
-It reads like `v1.0.0`.
+It reads like `v1.1.0`.
 
 ## About this repository
 
