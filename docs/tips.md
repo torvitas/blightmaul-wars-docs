@@ -46,4 +46,4 @@ Build your builder's tower for flyers before wave 5. It is the first tower on th
 * **Experience is shared.** Every kill of the team counts for all of you equally.
 * **Help each other's towers.** Gifts from your towers, a ray, a cable or a buff, can go to a team mate's tower. Use the Serve button.
 * **Share the fortress.** Anyone can buy its upgrades. Agree who saves for what.
-* **Walls join.** Your walls and your team mates' walls join into one.
+* **Walls join.** Your walls and your team mates' walls join into one, and your towers stand in them on round bases.
