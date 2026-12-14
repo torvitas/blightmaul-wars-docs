@@ -2,7 +2,7 @@
 
 # Creeps and waves
 
-All numbers on this page are those of game version 1.5.0.
+All numbers on this page are those of game version 1.6.0.
 
 ## The waves
 

@@ -46,7 +46,7 @@ The [map on the match page](match.md#the-map-and-the-creeps-way) shows the groun
 ## Walls and the maze
 
 The **Wall** costs 5 gold and is built in half a second. It blocks the way and does nothing else.
-Walls beside each other join into one wall, also those of your team mates.
+Walls beside each other join into one wall, also those of your team mates, and so do walls that touch only at a corner.
 Towers join them too: every tower stands on a round stone base that the walls beside it run up to.
 The base only changes the look. A tower blocks and shoots as it would without it, and clicking the base selects its tower.
 Later you can build a tower right over a wall.
