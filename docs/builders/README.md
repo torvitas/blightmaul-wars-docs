@@ -2,9 +2,9 @@
 
 # The builders
 
-At the start of a match every player picks one of these 9 builders. A builder builds nine towers of its own, five on the first page of its build buttons and four on the second. Every builder also has the wall, the house and four plates.
+At the start of a match every player picks one of these ten builders. A builder builds nine towers of its own, five on the first page of its build buttons and four on the second. The last, Lucan Fors, has none of his own: he draws his nine from the others. Every builder also has the wall, the house and four plates.
 
-All numbers on these pages are those of game version 1.9.0.
+All numbers on these pages are those of game version 1.10.0.
 
 | | Builder | Signature |
 | --- | --- | --- |
@@ -17,6 +17,7 @@ All numbers on these pages are those of game version 1.9.0.
 | <img src="../images/builders/kessel-faber-round.webp" width="64" alt="Kessel Faber"> | [Kessel Faber](kessel-faber.md), the Iron Architect, of the Tech Center | **Lock-on**: Creeps hit by your towers take 5% more damage from everything for 4 seconds. |
 | <img src="../images/builders/morna-vesper-round.webp" width="64" alt="Morna Vesper"> | [Morna Vesper](morna-vesper.md), the Sleepless, of the Nightmare Crypt | **Haunt**: A creep killed by your towers bursts with fright and hurts the creeps around it for 6% of its full health. |
 | <img src="../images/builders/sekha-mau-round.webp" width="64" alt="Sekha Mau"> | [Sekha Mau](sekha-mau.md), the Ninth Life, of the Cattery | **Double swipe**: Every hit of your towers has a 10% chance to strike a second time. |
+| <img src="../images/builders/lucan-fors-round.webp" width="64" alt="Lucan Fors"> | [Lucan Fors](lucan-fors.md), the Wild Card, of the Grand Bazaar | **Drawn**: one of the nine above, drawn when you pick him. |
 
 A builder's **signature** is a small dose of its own kind of control. Every tower of that builder adds it to every hit.
 
@@ -37,7 +38,7 @@ A builder's **signature** is a small dose of its own kind of control. Every towe
 
 ## Talents for all your towers
 
-Your builder gains a level every two waves or so. With each level you choose one of three talents. They are drawn from these six and from the builder talents of your nine towers, listed with each tower.
+Your builder gains a level every two waves or so. With each level you choose one of three talents. They are drawn from these six and from the builder talents of your nine towers, listed with each tower. With Lucan Fors, those of the nine towers he has drawn and of every kind of tower you have standing.
 
 | Talent | What it does |
 | --- | --- |
